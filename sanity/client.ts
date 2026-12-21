@@ -15,7 +15,7 @@ export const fallbackArtists = [
     name: 'Arnie',
     role: 'Tattoo Artist',
     specialty: 'Large-scale blackwork & micro-realism',
-    imageUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=800&auto=format&fit=crop',
+    imageUrl: '/images/arni.jpg',
   },
   {
     _id: '2',
