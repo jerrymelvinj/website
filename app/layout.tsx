@@ -73,6 +73,9 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
+  verification: {
+    google: 'veNixjQnN6VzuJmYkuS_YzGuJNjBMsgp_qCxbSSUDfY',
+  },
   other: {
     'geo.region': 'IN-KA',
     'geo.placename': 'Bengaluru',
