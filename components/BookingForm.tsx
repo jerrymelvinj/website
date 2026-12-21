@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, FormEvent } from 'react';
-import { User, Palette, Calendar, ChevronDown, MessageCircle, ShieldCheck, Sparkles } from 'lucide-react';
+import { User, Palette, Calendar, ChevronDown, MessageCircle, Sparkles } from 'lucide-react';
 
 export default function BookingForm() {
   const [name, setName] = useState('');
@@ -133,9 +133,6 @@ export default function BookingForm() {
                   <MessageCircle className="w-6 h-6" />
                   Book Appointment on WhatsApp
                 </button>
-                <p className="text-center text-xs text-gray-500 mt-3 flex items-center justify-center gap-1.5">
-                  <ShieldCheck className="w-3.5 h-3.5 text-brand-gold" /> Lifetime TattooCare Guarantee • Direct Instant WhatsApp Chat
-                </p>
               </div>
             </form>
           </div>
